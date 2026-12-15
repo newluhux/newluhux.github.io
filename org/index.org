@@ -41,6 +41,6 @@ Guix System / C / Rust / Embedded system
 
 * friends
 
-- NEO https://evex.one/
+- NEO https://eval-exec.com/
 
 - 灯花 http://yisui.zyglq.cn
